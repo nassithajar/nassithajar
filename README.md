@@ -57,31 +57,29 @@ SQL · JSON · XML · Excel · Dolibarr · Databases
 
 ## 🚀 Featured Projects
 
-### 💪 [GymApp — Training Platform](https://github.com/HAJAR-NASSIT/app-common)
-Workout routines, exercises and progress tracking across **Android, desktop and web**. Shared workout data lives in [gymweb-json](https://github.com/HAJAR-NASSIT/gymweb-json).
+### 💪 [GymApp — Training Platform](https://github.com/nassithajar/gymapp-common)
+Workout routines, exercises and progress tracking across **Android, desktop and web**. Shared workout data lives in [gymweb-json](https://github.com/nassithajar/gymweb-json).
 `Kotlin` · `Java Swing` · `Angular`
 
 ### 🔌 Fibre Control — Android App *(in development)*
 Work-order and expense management for fibre technicians, including monthly production records.
 `Kotlin` · `Room`
 
-### 🥤 [Elorrieta Vending](https://github.com/HAJAR-NASSIT/Proyecto-MaquinasVending)
+### 🥤 [Elorrieta Vending](https://github.com/nassithajar/elorrieta-vending)
 Vending machine management application.
 `Java` · `HTML` · `CSS`
 
-### 🎬 [Cinema App](https://github.com/HAJAR-NASSIT/Proyecto-Applicacion-Cinema)
+### 🎬 [Cinema App](https://github.com/nassithajar/cinema-app)
 Cinema ticket-sales application with database persistence.
 `Java` · `MySQL`
 
-### 🎵 [Spotify-Like](https://github.com/HAJAR-NASSIT/Proyecto-aplicacion-spotify)
+### 🎵 [Spotify-Like](https://github.com/nassithajar/spotify-like)
 Music management application with artists, albums and playlists.
 `Java` · `XML` · `Database`
 
-### 🍽️ [Mini Reto Restaurante](https://github.com/HAJAR-NASSIT/mini-reto-restaurante)
+### 🍽️ [Mini Reto Restaurante](https://github.com/nassithajar/mini-reto-restaurante)
 Restaurant mini-challenge built with Angular.
 `Angular` · `TypeScript` · `CSS`
-
-> 📚 More coursework: [DAM2_Asignaturas](https://github.com/HAJAR-NASSIT/DAM2_Asignaturas) — second-year DAM subjects and Python exercises.
 
 ## 🎓 Education
 
