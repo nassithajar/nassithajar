@@ -23,7 +23,6 @@ I'm looking to contribute to **real projects**, learn from experienced developer
 - 🎓 Studying **DAM** (2025–2027)
 - 📱 Building **Android, desktop and web** applications
 - 🗄️ Working with **SQL, MySQL, Firebase and Room**
-- 🌱 Improving my English toward **B2**
 - 🤝 Responsibility · Teamwork · Fast learning · Problem solving
 
 ## 🛠️ Tech Stack
@@ -96,7 +95,7 @@ Restaurant mini-challenge built with Angular.
 | 🇲🇦 Arabic | **C2** |
 | 🇪🇸 Spanish | **C1** |
 | 🇫🇷 French | **B2** |
-| 🇬🇧 English | **B1**, preparing for B2 |
+| 🇬🇧 English | **B1** |
 
 ## 📫 Let's Connect
 
